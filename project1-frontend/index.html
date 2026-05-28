@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager | DecodeLabs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">📋 TaskFlow</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <main>
+    <section class="hero">
+      <h1>Manage Your Tasks</h1>
+      <p>Stay organized. Stay productive. Built with DecodeLabs.</p>
+    </section>
+
+    <section class="form-section">
+      <h2>Add a New Task</h2>
+      <div class="form-box">
+        <input type="text" id="taskInput" placeholder="Enter task title..." />
+        <select id="taskCategory">
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Study">Study</option>
+        </select>
+        <button onclick="addTask()">Add Task</button>
+      </div>
+      <p class="error-msg" id="errorMsg">⚠️ Please enter a task!</p>
+    </section>
+
+    <section class="tasks-section">
+      <h2>My Tasks <span id="taskCount">(0)</span></h2>
+      <div class="task-grid" id="taskGrid">
+        <p class="empty-msg">No tasks yet. Add one above! 👆</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TaskFlow | Built for DecodeLabs Internship</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
